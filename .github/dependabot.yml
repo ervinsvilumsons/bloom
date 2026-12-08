@@ -12,4 +12,12 @@ updates:
     schedule:
       interval: daily
     target-branch: staging
-    open-pull-requests-limit: 10
+
+    # Disable normal version updates → only security updates
+    open-pull-requests-limit: 0
+    
+    groups:
+      all-composer-dependencies:
+        applies-to: security-updates
+        patterns:
+          - "*"
