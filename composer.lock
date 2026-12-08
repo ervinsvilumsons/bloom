@@ -504,15 +504,15 @@
         },
         {
             "name": "wp-plugin/social-pug",
-            "version": "1.36.3.2",
+            "version": "1.37.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/social-pug/",
-                "reference": "tags/1.36.3.2"
+                "reference": "tags/1.37.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/social-pug.1.36.3.2.zip"
+                "url": "https://downloads.wordpress.org/plugin/social-pug.1.37.0.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -531,7 +531,7 @@
                 "issues": "https://wordpress.org/support/plugin/social-pug",
                 "source": "https://plugins.svn.wordpress.org/social-pug"
             },
-            "time": "2026-11-10T15:44:16+00:00"
+            "time": "2026-12-07T13:00:13+00:00"
         },
         {
             "name": "wp-plugin/ultimate-dashboard",
