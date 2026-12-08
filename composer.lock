@@ -628,15 +628,15 @@
         },
         {
             "name": "wp-theme/kadence",
-            "version": "1.6.0.1",
+            "version": "1.6.0.2",
             "source": {
                 "type": "svn",
                 "url": "https://themes.svn.wordpress.org/kadence/",
-                "reference": "1.6.0.1"
+                "reference": "1.6.0.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/theme/kadence.1.6.0.1.zip"
+                "url": "https://downloads.wordpress.org/theme/kadence.1.6.0.2.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -650,7 +650,7 @@
                 "issues": "https://wordpress.org/support/theme/kadence",
                 "source": "https://themes.svn.wordpress.org/kadence"
             },
-            "time": "2026-11-20T03:07:56+00:00"
+            "time": "2026-12-04T00:55:51+00:00"
         }
     ],
     "packages-dev": [],
