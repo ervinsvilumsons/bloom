@@ -13,3 +13,8 @@ updates:
       interval: daily
     target-branch: staging
     open-pull-requests-limit: 10
+    
+    groups:
+      all-composer-dependencies:
+        patterns:
+          - "*"
