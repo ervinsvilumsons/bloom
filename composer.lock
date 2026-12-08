@@ -318,15 +318,15 @@
         },
         {
             "name": "wp-plugin/instagram-feed",
-            "version": "6.17.1",
+            "version": "6.17.2",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/instagram-feed/",
-                "reference": "tags/6.17.1"
+                "reference": "tags/6.17.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/instagram-feed.6.17.1.zip"
+                "url": "https://downloads.wordpress.org/plugin/instagram-feed.6.17.2.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -345,7 +345,7 @@
                 "issues": "https://wordpress.org/support/plugin/instagram-feed",
                 "source": "https://plugins.svn.wordpress.org/instagram-feed"
             },
-            "time": "2026-11-25T18:32:23+00:00"
+            "time": "2026-12-03T21:51:09+00:00"
         },
         {
             "name": "wp-plugin/meta-tag-manager",
