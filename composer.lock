@@ -566,15 +566,15 @@
         },
         {
             "name": "wp-plugin/updraftplus",
-            "version": "1.26.16",
+            "version": "1.26.17",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/updraftplus/",
-                "reference": "tags/1.26.16"
+                "reference": "tags/1.26.17"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/updraftplus.1.26.16.zip"
+                "url": "https://downloads.wordpress.org/plugin/updraftplus.1.26.17.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -593,7 +593,7 @@
                 "issues": "https://wordpress.org/support/plugin/updraftplus",
                 "source": "https://plugins.svn.wordpress.org/updraftplus"
             },
-            "time": "2026-11-17T10:58:47+00:00"
+            "time": "2026-12-08T12:10:29+00:00"
         },
         {
             "name": "wp-plugin/w3-total-cache",
