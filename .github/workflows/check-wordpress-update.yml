@@ -118,7 +118,7 @@ jobs:
           PHP_VERSION: ${{ steps.php.outputs.version }}
           DRY_RUN: ${{ inputs.dry_run || 'false' }}
           # Comma-separated lists (leave empty if unused)
-          ISSUE_LABELS: "dependencies,php,wordpress"
+          ISSUE_LABELS: "dependencies,php"
           ISSUE_ASSIGNEES: ${{ secrets.WP_UPDATE_ASSIGNEE }}
         run: |
           set -euo pipefail
