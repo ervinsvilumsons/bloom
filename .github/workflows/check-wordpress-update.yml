@@ -148,7 +148,7 @@ jobs:
             --state open \
             --limit 100 \
             --json title \
-            --jq --arg title "$TITLE" '[.[] | select(.title == $title)] | length')
+            | jq --arg title "$TITLE" '[.[] | select(.title == $title)] | length')
 
           if [ "$EXISTS" -gt 0 ]; then
             echo "An open issue for '${TITLE}' already exists."
